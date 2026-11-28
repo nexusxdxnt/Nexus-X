@@ -2,6 +2,13 @@
 
 Todas as mudanças notáveis do Nexus X são documentadas neste arquivo.
 
+## [6.4.2] - 2026-11-28
+
+Conserto da 6.4.1, que não deixava entrar na conta.
+
+### Corrigido
+- Login e cadastro, que na 6.4.1 não funcionavam (o app tentava falar com um servidor errado). Quem instalou a 6.4.1 precisa baixar e instalar a 6.4.2 pelo site uma vez.
+
 ## [6.4.1] - 2026-11-28
 
 Screen Nexus: capturas de tela no Nexus, Modo FPS automático e um app que abre as telas na hora.
