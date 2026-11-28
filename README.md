@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/logo.png" alt="Nexus X" width="120" />
+  <img src="docs/nexusx-logo.png" alt="Nexus X" width="120" />
 
   # NEXUS X
 
