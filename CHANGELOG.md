@@ -2,6 +2,32 @@
 
 Todas as mudanças notáveis do Nexus X são documentadas neste arquivo.
 
+## [6.4.0] - 2026-11-28
+
+Screen Nexus: capturas de tela no Nexus, Modo FPS automático e um app que abre as telas na hora.
+
+### Novo
+- **Screen Nexus**: o Print Screen captura uma região, uma janela ou a tela inteira, com setas, formas, texto, desfoque e números direto na tela congelada. As capturas ficam em Biblioteca › Capturas e as opções em Configurações › Screen Nexus.
+- Biblioteca › Capturas: clique para abrir a captura e botão direito para Copiar, Mostrar na pasta ou mandar para a Lixeira.
+- Os painéis da barra de cima (notificações, conta, busca e os botões do Game Mode, Game Bar, Capturar e Nexus Command) agora saem presos ao botão que os abre, como uma aba.
+
+### Mudou
+- **Modo FPS automático**: com o Game Mode ligado, o Nexus deixa Fortnite, LoL e VALORANT mais rápidos sozinho, sem botão. Desligar o Game Mode devolve as configurações dos jogos.
+- O Raio-X do PC só aparece quando algo está segurando o FPS.
+- Cards dos jogos em "No seu PC" com um botão de play no centro da capa e uma linha clara ao passar o mouse.
+- As telas aparecem na hora, sem animação de entrada, e Início, Memória, Jogos e Biblioteca abrem prontas, sem carregar de novo a cada entrada.
+- A vitrine "Novos no Nexus" desliza para o lado ao trocar de jogo.
+- Avisos de tela vazia menores e iguais em todas as telas.
+- A régua do aviso do Game Mode enche uma etapa por vez.
+
+### Corrigido
+- "Mostrar na pasta" de clipes e capturas abre a pasta com o arquivo selecionado.
+- Trocar a foto ou o nome do perfil não mostra mais a tela de abertura.
+- Voltar da bandeja depois de muito tempo mostra a abertura antes da tela, em vez de mostrar a tela, a abertura e a tela de novo.
+- O painel da bandeja fecha ao clicar fora mesmo quando abre pelos ícones ocultos.
+- Uma notificação que aparecia em branco no sino.
+- Falha de conexão no login com Discord não mostra mais um erro técnico.
+
 ## [6.3.0] - 2026-11-26
 
 Mais FPS: o Nexus mostra o que está segurando o seu PC e ajusta o jogo para rodar mais rápido.
