@@ -2,7 +2,7 @@
 
 Todas as mudanças notáveis do Nexus X são documentadas neste arquivo.
 
-## [6.4.0] - 2026-11-28
+## [6.4.1] - 2026-11-28
 
 Screen Nexus: capturas de tela no Nexus, Modo FPS automático e um app que abre as telas na hora.
 
@@ -19,6 +19,7 @@ Screen Nexus: capturas de tela no Nexus, Modo FPS automático e um app que abre 
 - A vitrine "Novos no Nexus" desliza para o lado ao trocar de jogo.
 - Avisos de tela vazia menores e iguais em todas as telas.
 - A régua do aviso do Game Mode enche uma etapa por vez.
+- O Nexus busca atualizações só no site do Nexus.
 
 ### Corrigido
 - "Mostrar na pasta" de clipes e capturas abre a pasta com o arquivo selecionado.
