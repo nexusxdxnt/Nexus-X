@@ -2,6 +2,14 @@
 
 Todas as mudanças notáveis do Nexus X são documentadas neste arquivo.
 
+## [6.4.3] - 2026-11-29
+
+Conserto do Jogar e dos atalhos depois de o Nexus ficar na bandeja.
+
+### Corrigido
+- O botão Jogar pedia para ativar a licença, mesmo com ela ativa, depois de o Nexus ficar um tempo na bandeja.
+- Na mesma situação, o Nexus Command (Alt+N), o Game Mode e o Zero Lag podiam ficar desligados até reabrir o app.
+
 ## [6.4.2] - 2026-11-28
 
 Conserto da 6.4.1, que não deixava entrar na conta.
