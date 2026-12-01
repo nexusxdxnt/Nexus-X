@@ -2,6 +2,26 @@
 
 Todas as mudanças notáveis do Nexus X são documentadas neste arquivo.
 
+## [6.6.0] - 2026-12-01
+
+Avisos, abertura e Game Bar refeitos, e o jogo abre sem a limpeza de memória que atrapalhava.
+
+### Novo
+- Abertura e telas de atualização novas: a marca enche de roxo.
+- Game Bar nas cores do app, com as marcas oficiais, e a posição das janelinhas fica salva.
+- Cada partida com perfil de FPS é medida quadro a quadro, para comparações mais certas.
+
+### Mudou
+- Avisos refeitos: otimizando o jogo, clipe, captura e assinatura vencendo.
+- Telas de sem conexão, licença em outro PC e conta bloqueada refeitas.
+- O instalador tem cantos arredondados em qualquer Windows.
+- Nos Ryzen X3D de dois blocos (7900X3D, 7950X3D, 9900X3D e 9950X3D), o Nexus não troca mais o plano de energia nem desliga o estacionamento de núcleos.
+
+### Corrigido
+- Ao abrir o jogo, o Nexus esvaziava a memória de tudo, até do próprio jogo. Agora só age com menos de 15% de memória disponível, e só no cache menos usado.
+- A limpeza automática de memória podia rodar no meio da partida.
+- Net Boost: um dos ajustes de prioridade não fazia efeito.
+
 ## [6.5.0] - 2026-12-01
 
 Atalhos num lugar só, cores no print, ajustes que dá para desligar e um primeiro acesso novo.
