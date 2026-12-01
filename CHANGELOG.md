@@ -2,6 +2,29 @@
 
 Todas as mudanças notáveis do Nexus X são documentadas neste arquivo.
 
+## [6.5.0] - 2026-12-01
+
+Atalhos num lugar só, cores no print, ajustes que dá para desligar e um primeiro acesso novo.
+
+### Novo
+- Botão **Atalhos** na barra de cima: mostra a Game Bar, o Capturar, o Nexus Command e o Screen Nexus, e troca a tecla ali mesmo.
+- Screen Nexus: cor personalizada, conta-gotas para copiar uma cor da tela (I) e formas preenchidas ou só com contorno (F). As escolhas ficam salvas.
+- Screen Nexus no menu da bandeja, que também ficou menor.
+- Power Tweaks: cada ajuste pode ser desligado sozinho.
+- Net Boost: botão para desligar e voltar como era antes.
+
+### Mudou
+- Power Tweaks e Net Boost mostram o que está valendo de verdade no Windows e, depois de ativos, só deixam desligar.
+- Primeiro acesso, aviso do Windows Defender, novidades e aviso do Debloat refeitos, com animações suaves.
+- O ícone da bandeja é o símbolo roxo.
+
+### Corrigido
+- A tela piscava no primeiro print depois de abrir o app.
+- A nota do PC subia e caía no fim do Boost, e era preciso rodar duas vezes: a limpeza de memória agora rende na primeira e a nota é a medida.
+- Power Tweaks não guardava o que foi marcado e contava como aplicado o que não estava.
+- O ajuste Memória virtual não funcionava no Windows 11 novo.
+- As novidades apareciam por um instante antes do aviso do Defender.
+
 ## [6.4.3] - 2026-11-29
 
 Conserto do Jogar e dos atalhos depois de o Nexus ficar na bandeja.
