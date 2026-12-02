@@ -2,6 +2,16 @@
 
 Todas as mudanças notáveis do Nexus X são documentadas neste arquivo.
 
+## [7.0.1] - 2026-12-02
+
+Abertura nova em 3D e telas de entrada mais limpas.
+
+### Mudou
+- A abertura do app mostra a marca em 3D, enchendo de roxo e girando com o mouse.
+- Primeiro acesso: a tela de boas-vindas usa o mesmo fundo roxo da tela de login.
+- Tela de Entrar: os avisos aparecem como uma frase simples, sem caixa.
+- Screen Nexus: a ferramenta de texto saiu.
+
 ## [7.0.0] - 2026-12-02
 
 Visual novo no Início, nos Jogos e na Biblioteca, e uma atualização de segurança: instale para o Nexus X voltar a conferir a sua licença.
