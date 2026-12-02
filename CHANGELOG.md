@@ -2,6 +2,27 @@
 
 Todas as mudanças notáveis do Nexus X são documentadas neste arquivo.
 
+## [7.0.0] - 2026-12-02
+
+Visual novo no Início, nos Jogos e na Biblioteca, e uma atualização de segurança: instale para o Nexus X voltar a conferir a sua licença.
+
+### Novo
+- Criar conta com email: aviso claro para confirmar pelo link e botão **Enviar o email de novo**.
+- **Esqueci a senha** na tela de Entrar: chega um email com o link para criar uma senha nova.
+
+### Mudou
+- Início refeito: só a nota, de vidro líquido, e o que pesa no PC. Clique na nota para dar o Boost: ela enche enquanto prepara o PC.
+- Ao abrir o app, uma luz desenha a nota no Início.
+- Fundo do Início e tela de login com um degradê roxo que se move devagar, no lugar das capas de jogos.
+- Tela Jogos: clique num jogo do catálogo para ver o trailer e a loja dele. As capas aparecem inteiras, e algumas foram trocadas pelas oficiais.
+- Biblioteca: clipes e capturas surgem com calma, um por um.
+- As telas ganharam uma borda fina em volta, com os quatro cantos arredondados.
+- A página que aparece no navegador ao entrar com Discord está no visual novo.
+
+### Corrigido
+- O app conversa com o servidor com uma chave nova, mais segura.
+- A versão 6.6.0 mostrava "Sem conexão com o servidor" depois da troca da chave.
+
 ## [6.6.0] - 2026-12-01
 
 Avisos, abertura e Game Bar refeitos, e o jogo abre sem a limpeza de memória que atrapalhava.
